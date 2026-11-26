@@ -1,0 +1,5 @@
+TEXT-CORE-DATA v1
+This file is required to get past the update screen.
+It lives in the GitHub repo but is NOT included in the build,
+so a fresh install downloads it on first launch.
+Placeholder content - replace with whatever you like.
